@@ -1,0 +1,10 @@
+/* SupaBird in wp-admin: the composer's size, and the dialog opened from the post editor. */
+.supabird-frame { padding-top: 10px; width: 400px; max-width: 100%; height: 580px; border-radius: 12px; box-shadow: 0 1px 3px rgba(0, 0, 0, .15); overflow: hidden; }
+#supabird-page.supabird-frame { margin-top: 16px; }
+.supabird-notice { padding: 20px; font-size: 14px; }
+.supabird-notice p { margin: 0 0 12px; }
+.supabird-modal { position: fixed; inset: 0; z-index: 100100; background: rgba(0, 0, 0, .55); display: flex; align-items: center; justify-content: center; padding: 16px; }
+.supabird-dialog { position: relative; width: 400px; max-width: 100%; }
+.supabird-dialog .supabird-frame { padding-top: 38px; height: min(580px, calc(100vh - 32px)); box-shadow: 0 10px 40px rgba(0, 0, 0, .35); }
+.supabird-close { position: absolute; top: 6px; right: 6px; z-index: 2; width: 28px; height: 28px; border: 0; border-radius: 50%; background: transparent; font-size: 22px; line-height: 1; cursor: pointer; color: #50575e; }
+.supabird-close:hover, .supabird-close:focus { background: rgba(0, 0, 0, .08); }
